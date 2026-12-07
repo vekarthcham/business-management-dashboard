@@ -4,43 +4,65 @@ A full-stack business intelligence and operations dashboard built using React, N
 
 KarMart helps businesses monitor performance, manage daily operations, analyze sales, understand customers, and track inventory through a centralized dashboard.
 
+## Application Screenshots
+
+### 1. Dashboard Overview
+
+![KarMart Dashboard](Screenshots/dashboard.png)
+
+### 2. Sales Analytics
+
+![KarMart Sales Analytics](Screenshots/sales-analytics.png)
+
+### 3. Inventory Intelligence
+
+![KarMart Inventory Intelligence](Screenshots/inventory.png)
+
+### 4. Business Action Center
+
+![KarMart Business Action Center](Screenshots/action-center.png)
+
+### 5. Customer Intelligence
+
+![KarMart Customer Intelligence](Screenshots/customers.png)
+
 ## Key Features
 
-### Business Overview
+### 1. Business Overview
 - Total sales, orders, customers, and products
 - Average order value
 - Revenue by category
 - Order status distribution
 - Recent order activity
 
-### Order Management
+### 2. Order Management
 - View and manage orders
 - Create orders with multiple products
 - Update order statuses
-- View order details
+- View individual order details
 - Cancel orders
 
-### Customer Intelligence
+### 3. Customer Intelligence
 - Customer directory
 - Customer profiles and purchase history
-- Customer insights
+- Customer purchase insights
 
-### Product Management
+### 4. Product Management
 - Product information and listings
 - Product performance analysis
 
-### Sales Analytics
+### 5. Sales Analytics
 - Monthly sales trends
 - Revenue analysis
 - Top-performing products
 - Order and average-order-value metrics
 
-### Inventory Intelligence
+### 6. Inventory Intelligence
 - Stock monitoring
 - Inventory valuation
 - Low-stock and out-of-stock alerts
 
-### Business Action Center
+### 7. Business Action Center
 - Pending-order monitoring
 - Inventory alerts
 - Operational action items
@@ -80,6 +102,13 @@ business-management-dashboard/
 │   ├── package.json
 │   └── vite.config.js
 │
+├── Screenshots/
+│   ├── dashboard.png
+│   ├── sales-analytics.png
+│   ├── inventory.png
+│   ├── action-center.png
+│   └── customers.png
+│
 ├── .gitignore
 └── README.md
 ```
@@ -96,7 +125,13 @@ business-management-dashboard/
 
 The database should be named `business_management_db` and contain these seven tables:
 
-`customers`, `employees`, `categories`, `products`, `orders`, `order_items`, `payments`.
+- `customers`
+- `employees`
+- `categories`
+- `products`
+- `orders`
+- `order_items`
+- `payments`
 
 In MySQL Workbench, run:
 
@@ -135,7 +170,7 @@ npm run dev
 
 Test the API:
 
-`http://localhost:5000/api/health`
+http://localhost:5000/api/health
 
 ### 4. Frontend Setup
 
@@ -148,7 +183,7 @@ npm run dev
 
 Open the local URL printed by Vite, usually:
 
-`http://localhost:5173`
+http://localhost:5173
 
 ## API Overview
 
@@ -173,12 +208,15 @@ Open the local URL printed by Vite, usually:
 The application uses synthetic demonstration data to showcase business operations and analytics.
 
 Current dataset:
-- 98 customers
-- 15 employees
-- 40 products
-- 500 orders
-- 996 order items
-- 500 payment records
+
+| Entity | Records |
+|---|---:|
+| Customers | 98 |
+| Employees | 15 |
+| Products | 40 |
+| Orders | 500 |
+| Order Items | 996 |
+| Payments | 500 |
 
 No real customer or payment information is intended to be included in the demonstration dataset.
 
